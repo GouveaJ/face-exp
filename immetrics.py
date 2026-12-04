@@ -8,7 +8,7 @@ from skimage.metrics import (
     structural_similarity
 )
 
-im1_path, im2_path = sys.argv[1:]
+im1_path, im2_path, fname = sys.argv[1:]
 im1 = np.array(Image.open(im1_path).convert("RGB"))
 im2 = np.array(Image.open(im2_path).convert("RGB"))
 
@@ -24,5 +24,5 @@ results = {
     "ssim":ssim
 }
 
-with open("results.json","w") as f:
+with open(f"{fname}.json","w") as f:
     json.dump(results,f,indent=4)
