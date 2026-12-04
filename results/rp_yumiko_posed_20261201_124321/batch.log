@@ -1,0 +1,2128 @@
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.531  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1000.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1000.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.614 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1000 
+00:00.938  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.547  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1001.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1001.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.576 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1001 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.500  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1002.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1002.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.554 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1002 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.469  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1003.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1003.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.549 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1003 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.437  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1004.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1004.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.555 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1004 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.469  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1005.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1005.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.553 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1005 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.516  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1006.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1006.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.593 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1006 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.485  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1007.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1007.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.566 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1007 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1008.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1008.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.551 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1008 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1009.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1009.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.551 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1009 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.469  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1010.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1010.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.553 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1010 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.500  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1011.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1011.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.600 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1011 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1012.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1012.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.554 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1012 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.437  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1013.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1013.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.550 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1013 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.438  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1014.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1014.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.548 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1014 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1015.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1015.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.557 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\1_spp\rp_yumiko_posed_1spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_1spp_seed1015 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1000.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1000.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.565 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1000 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.469  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1001.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1001.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.575 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1001 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1002.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1002.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.574 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1002 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.547  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1003.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1003.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.616 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1003 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1004.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1004.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.570 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1004 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.468  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1005.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1005.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.566 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1005 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.468  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1006.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1006.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.575 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1006 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1007.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1007.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.565 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1007 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.484  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1008.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1008.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.575 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1008 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1009.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1009.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.561 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1009 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1010.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1010.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.565 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1010 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1011.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1011.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.565 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1011 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1012.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1012.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.567 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1012 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.468  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1013.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1013.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.581 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1013 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1014.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1014.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.565 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1014 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1015.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1015.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.564 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\2_spp\rp_yumiko_posed_2spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_2spp_seed1015 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.484  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1000.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1000.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.599 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1000 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.500  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1001.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1001.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.603 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1001 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.485  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1002.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1002.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.592 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1002 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.500  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1003.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1003.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.606 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1003 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.484  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1004.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1004.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.600 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1004 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.531  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1005.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1005.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.596 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1005 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.484  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1006.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1006.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.592 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1006 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.484  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1007.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1007.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.601 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1007 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.469  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1008.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1008.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.595 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1008 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.500  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1009.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1009.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.603 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1009 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.500  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1010.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1010.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.602 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1010 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.531  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1011.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1011.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.606 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1011 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.531  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1012.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1012.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.611 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1012 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.625  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1013.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1013.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.676 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1013 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.531  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1014.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1014.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.616 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1014 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.515  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1015.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1015.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.606 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\4_spp\rp_yumiko_posed_4spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_4spp_seed1015 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.563  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1000.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1000.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.668 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1000 
+00:00.938  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.704  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1001.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1001.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.737 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1001 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.594  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1002.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1002.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.673 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1002 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.563  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1003.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1003.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.665 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1003 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.562  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1004.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1004.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.672 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1004 
+00:00.907  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.594  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1005.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1005.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.668 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1005 
+00:00.937  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.672  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1006.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1006.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.712 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1006 
+00:00.907  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.610  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1007.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1007.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.668 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1007 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.547  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1008.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1008.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.655 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1008 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.593  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1009.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1009.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.690 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1009 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.656  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1010.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1010.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.698 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1010 
+00:00.907  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.641  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1011.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1011.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.709 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1011 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.625  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1012.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1012.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.688 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1012 
+00:00.938  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.703  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1013.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1013.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.738 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1013 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.578  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1014.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1014.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.680 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1014 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.578  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1015.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1015.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.667 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\8_spp\rp_yumiko_posed_8spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_8spp_seed1015 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.782  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1000.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1000.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.834 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1000 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.719  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1001.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1001.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.786 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1001 
+00:00.938  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.797  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1002.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1002.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.829 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1002 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.719  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1003.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1003.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.798 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1003 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.718  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1004.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1004.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.793 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1004 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.719  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1005.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1005.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.786 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1005 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.719  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1006.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1006.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.786 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1006 
+00:00.921  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.734  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1007.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1007.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.788 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1007 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.672  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1008.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1008.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.768 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1008 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.703  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1009.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1009.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.778 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1009 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.703  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1010.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1010.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.783 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1010 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.719  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1011.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1011.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.796 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1011 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.735  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1012.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1012.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.789 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1012 
+00:00.907  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.735  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1013.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1013.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.805 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1013 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.750  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1014.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1014.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.807 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1014 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.703  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1015.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1015.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.781 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\16_spp\rp_yumiko_posed_16spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_16spp_seed1015 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.968  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1000.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1000.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.034 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1000 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.953  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1001.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1001.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.002 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1001 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.906  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1002.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1002.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.004 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1002 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.922  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1003.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1003.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.009 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1003 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.937  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1004.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1004.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.018 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1004 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.968  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1005.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1005.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.037 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1005 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.922  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1006.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1006.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.000 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1006 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.875  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1007.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1007.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.992 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1007 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.906  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1008.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1008.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.006 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1008 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.922  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1009.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1009.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.000 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1009 
+00:00.907  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.938  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1010.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1010.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.013 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1010 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.906  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1011.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1011.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.010 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1011 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.891  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1012.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1012.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.002 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1012 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.875  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1013.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1013.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.996 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1013 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.906  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1014.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1014.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.007 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1014 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:01.922  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1015.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1015.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.008 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\32_spp\rp_yumiko_posed_32spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_32spp_seed1015 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.407  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1000.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1000.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.485 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1000 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.359  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1001.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1001.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.461 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1001 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.375  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1002.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1002.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.472 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1002 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.500  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1003.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1003.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.561 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1003 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.391  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1004.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1004.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.486 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1004 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.391  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1005.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1005.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.487 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1005 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.421  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1006.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1006.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.476 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1006 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.375  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1007.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1007.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.472 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1007 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.406  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1008.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1008.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.498 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1008 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.407  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1009.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1009.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.506 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1009 
+00:00.953  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.484  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1010.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1010.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.507 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1010 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.407  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1011.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1011.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.506 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1011 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.391  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1012.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1012.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.497 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1012 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.375  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1013.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1013.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.491 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1013 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1014.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1014.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.548 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1014 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend"
+00:02.515  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1015.exr'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\rp_yumiko_posed.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1015.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 1.565 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\rp_yumiko_posed_20261201_124321\64_spp\rp_yumiko_posed_64spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: rp_yumiko_posed_64spp_seed1015 

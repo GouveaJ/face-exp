@@ -1,0 +1,2128 @@
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1000.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1000.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.271 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1000 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1001.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1001.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.256 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1001 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1002.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1002.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.254 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1002 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1003.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1003.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.257 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1003 
+00:00.843  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.140  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1004.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1004.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.251 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1004 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1005.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1005.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.245 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1005 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.187  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1006.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1006.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.264 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1006 
+00:00.969  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.266  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1007.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1007.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.256 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1007 
+00:00.907  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.204  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1008.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1008.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.252 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1008 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1009.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1009.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.253 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1009 
+00:00.921  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.218  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1010.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1010.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.254 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1010 
+00:00.938  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.235  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1011.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1011.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.263 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1011 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.157  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1012.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1012.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.239 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1012 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.140  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1013.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1013.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.239 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1013 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1014.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1014.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.246 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1014 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.157  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1015.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1015.exr
+SPP: 1
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.245 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\1_spp\00005_36_close_1spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_1spp_seed1015 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.204  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1000.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1000.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.268 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1000 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1001.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1001.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.253 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1001 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.188  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1002.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1002.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.264 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1002 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.171  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1003.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1003.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.253 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1003 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1004.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1004.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.252 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1004 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1005.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1005.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.259 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1005 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1006.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1006.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.263 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1006 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1007.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1007.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.256 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1007 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1008.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1008.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.252 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1008 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1009.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1009.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.264 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1009 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.219  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1010.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1010.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.257 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1010 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1011.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1011.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.253 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1011 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.171  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1012.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1012.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.255 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1012 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1013.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1013.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.253 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1013 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1014.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1014.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.252 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1014 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.141  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1015.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1015.exr
+SPP: 2
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.249 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\2_spp\00005_36_close_2spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_2spp_seed1015 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1000.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1000.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.273 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1000 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1001.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1001.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.274 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1001 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1002.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1002.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.273 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1002 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.157  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1003.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1003.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.271 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1003 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.141  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1004.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1004.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.272 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1004 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.157  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1005.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1005.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.272 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1005 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1006.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1006.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.272 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1006 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.157  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1007.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1007.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.273 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1007 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.157  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1008.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1008.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.273 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1008 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1009.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1009.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.273 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1009 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.157  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1010.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1010.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.273 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1010 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.172  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1011.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1011.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.273 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1011 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1012.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1012.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.269 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1012 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.171  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1013.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1013.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.272 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1013 
+00:00.843  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1014.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1014.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.272 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1014 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.156  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1015.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1015.exr
+SPP: 4
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.270 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\4_spp\00005_36_close_4spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_4spp_seed1015 
+00:00.843  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1000.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1000.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.312 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1000 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1001.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1001.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.312 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1001 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.204  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1002.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1002.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.315 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1002 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.219  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1003.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1003.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.315 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1003 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.188  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1004.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1004.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.317 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1004 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1005.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1005.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.310 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1005 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.219  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1006.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1006.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.317 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1006 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.250  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1007.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1007.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.314 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1007 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.188  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1008.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1008.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.313 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1008 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1009.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1009.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.315 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1009 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1010.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1010.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.313 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1010 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1011.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1011.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.313 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1011 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1012.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1012.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.314 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1012 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1013.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1013.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.314 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1013 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1014.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1014.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.312 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1014 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.203  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1015.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1015.exr
+SPP: 8
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.314 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\8_spp\00005_36_close_8spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_8spp_seed1015 
+00:00.843  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.281  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1000.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1000.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.397 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1000 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.281  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1001.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1001.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.397 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1001 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.281  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1002.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1002.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.398 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1002 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.281  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1003.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1003.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.398 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1003 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.281  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1004.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1004.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.402 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1004 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.282  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1005.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1005.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.399 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1005 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.281  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1006.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1006.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.401 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1006 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.297  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1007.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1007.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.403 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1007 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.281  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1008.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1008.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.395 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1008 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.281  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1009.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1009.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.403 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1009 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.297  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1010.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1010.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.399 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1010 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.282  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1011.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1011.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.404 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1011 
+00:00.906  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.344  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1012.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1012.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.402 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1012 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.329  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1013.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1013.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.403 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1013 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.360  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1014.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1014.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.408 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1014 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.328  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1015.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1015.exr
+SPP: 16
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.410 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\16_spp\00005_36_close_16spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_16spp_seed1015 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.485  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1000.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1000.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.578 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1000 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.468  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1001.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1001.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.577 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1001 
+00:00.843  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.453  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1002.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1002.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.576 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1002 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.468  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1003.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1003.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.577 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1003 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.468  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1004.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1004.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.579 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1004 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.500  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1005.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1005.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.579 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1005 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.484  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1006.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1006.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.575 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1006 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.484  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1007.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1007.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.579 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1007 
+00:00.875  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.484  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1008.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1008.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.579 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1008 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.515  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1009.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1009.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.583 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1009 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.593  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1010.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1010.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.666 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1010 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.563  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1011.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1011.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.597 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1011 
+00:00.907  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.532  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1012.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1012.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.594 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1012 
+00:00.984  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.609  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1013.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1013.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.597 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1013 
+00:00.969  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.609  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1014.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1014.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.605 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1014 
+00:00.891  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.531  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1015.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1015.exr
+SPP: 32
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.606 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\32_spp\00005_36_close_32spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_32spp_seed1015 
+00:00.938  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.938  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1000.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1000.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.965 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1000.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1000.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1000 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.875  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1001.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1001.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.951 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1001.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1001.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1001 
+00:00.890  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.875  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1002.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1002.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.940 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1002.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1002.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1002 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1003.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1003.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.939 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1003.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1003.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1003 
+00:00.843  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1004.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1004.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.939 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1004.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1004.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1004 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1005.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1005.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.944 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1005.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1005.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1005 
+00:00.844  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.812  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1006.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1006.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.942 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1006.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1006.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1006 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1007.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1007.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.939 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1007.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1007.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1007 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1008.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1008.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.936 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1008.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1008.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1008 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1009.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1009.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.933 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1009.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1009.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1009 
+00:00.860  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.829  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1010.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1010.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.939 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1010.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1010.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1010 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1011.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1011.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.936 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1011.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1011.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1011 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1012.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1012.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.939 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1012.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1012.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1012 
+00:00.922  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.890  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1013.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1013.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.939 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1013.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1013.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1013 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1014.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1014.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.937 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1014.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1014.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1014 
+00:00.859  blend            | Read blend: "C:\Users\VHLab\Documents\face-exp\00005_36_close.blend"
+00:01.828  render           | Saved: 'C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1015.png'
+============================================================
+Starting Cycles render
+Input: C:\Users\VHLab\Documents\face-exp\00005_36_close.blend
+Output: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1015.exr
+SPP: 64
+Device: GPU
+============================================================
+============================================================
+Render completed successfully
+Render time: 0.936 seconds
+Image: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1015.exr
+Metadata: C:\Users\VHLab\Documents\face-exp\results\00005_36_close_20261201_123638\64_spp\00005_36_close_64spp_seed1015.json
+============================================================
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+SUCCESS: 00005_36_close_64spp_seed1015 

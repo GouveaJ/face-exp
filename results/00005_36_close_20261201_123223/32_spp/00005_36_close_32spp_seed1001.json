@@ -1,0 +1,61 @@
+{
+    "input_file": "C:\\Users\\VHLab\\Documents\\face-exp\\00005_36_close.blend",
+    "output_file": "C:\\Users\\VHLab\\Documents\\face-exp\\results\\00005_36_close_20261201_123223\\32_spp\\00005_36_close_32spp_seed1001.exr",
+    "metadata_file": "C:\\Users\\VHLab\\Documents\\face-exp\\results\\00005_36_close_20261201_123223\\32_spp\\00005_36_close_32spp_seed1001.json",
+    "timestamp": "2026-12-01T15:34:14.052059+00:00",
+    "render_settings": {
+        "engine": "CYCLES",
+        "samples_per_pixel": 32,
+        "adaptive_sampling": false,
+        "seed": 1001,
+        "device": "GPU",
+        "resolution": {
+            "width": 1920,
+            "height": 1080,
+            "percentage": 50
+        },
+        "resolution_percentage": 50
+    },
+    "hardware": {
+        "platform": "Windows-11-10.0.26200-SP0",
+        "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+        "machine": "AMD64",
+        "python_version": "3.13.13",
+        "blender_version": "5.3.0",
+        "blender_build_branch": "blender-v5.3-release"
+    },
+    "scene": {
+        "scene_name": "Scene",
+        "object_count": 4,
+        "mesh_count": 2,
+        "light_count": 1,
+        "camera": "Camera.001",
+        "objects": [
+            {
+                "name": "Sun",
+                "type": "LIGHT"
+            },
+            {
+                "name": "00005_36_LOD1",
+                "type": "MESH"
+            },
+            {
+                "name": "Camera.001",
+                "type": "CAMERA"
+            },
+            {
+                "name": "rp_yumiko_posed_003_100k",
+                "type": "MESH"
+            }
+        ]
+    },
+    "render": {
+        "status": "success",
+        "render_time_seconds": 0.5294229999999516,
+        "render_time_minutes": 0.00882371666666586,
+        "render_time_formatted": "0:00:00.529423",
+        "finished_at": "2026-12-01T15:34:14.598510+00:00",
+        "image_exists": true,
+        "image_size_bytes": 1832781
+    }
+}
